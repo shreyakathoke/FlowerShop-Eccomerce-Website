@@ -1,0 +1,485 @@
+@charset "utf-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body{
+  background-color: #ffffff;
+ 
+}
+
+li{
+   list-style: none;
+}
+
+a{
+  text-decoration: none;
+}
+
+/*navigation*/
+body{
+  overflow-x: hidden;
+  
+}
+
+
+header{
+
+  background: linear-gradient(rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0.5)),url(../image/illustration/cta.jpg);
+  background-repeat: no-repeat;
+  background-size:cover ;
+  background-position:center;
+  
+}
+.hero1 li a{
+  color: #ff6e4e;
+  text-decoration: none;
+  font-size: 1.2rem;
+
+}
+.hero h1{
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight:bolder;
+}
+
+.bar button{
+  width: 30px;
+  height: 30px;
+  font-size: 1.2rem;
+  color: #ff6e4e;
+  border:1px solid #de6347;
+  background-color: transparent;
+  box-shadow:1px 1px 1px 1px #ff6e4e;
+}
+
+.bar button i{
+  align-content: center;
+}
+
+.hero-section h6{
+  color: #ffffff;
+}
+.hero-section h2{
+  font-size: 3rem;
+  color: #ffffff;
+  padding: 20px;
+}
+.hero-section p{
+  color: #ffffff;
+  font-weight: 400;
+}
+.hero-section button{
+  width: 150px;
+  height: 50px;
+  border-radius: 10px;
+  background-color: #ff6e4e;
+  color: #ffffff;
+  font-weight: 500;
+  border: 1px solid #ff6e4e;
+  margin-bottom: 40px;
+}
+
+.hero-section button:hover{
+  background: linear-gradient(#ffffff,#de6347);
+  cursor: pointer;
+}
+
+.homee{
+  margin-right: 200px;
+}
+
+.homee ul{
+  padding-top: 5px;
+}
+.homee ul li a{
+ 
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.3rem;
+}
+
+.homee ul li a:hover{
+  color: #ff6e4e;
+  
+  
+}
+.home a{
+  color: #ff6e4e;
+}
+.home a {
+  font-size: 2rem;
+}
+
+/*divesection*/
+.divsection{
+  background-color: rgb(251, 240, 242);
+}
+
+.divsection1{
+  background-color: #ffffff;
+  border: 1px solid #ff6e4e;
+  box-shadow: 2px 2px 2px #de6347;
+}
+
+.divsection1 h6{
+  color: #ff6e4e;
+}
+.divsection1 h3{
+  font-weight: 300;
+}
+.divsection1 p{
+  color: rgb(90, 89, 89);
+}
+
+/*florist*/
+.Florist img{
+ width: 130px;
+  border-radius: 100px 100px 0px 0px;
+  
+
+}
+.img1{
+  height: 300px;
+  padding-bottom: 50px;
+  background-size: cover;
+  background-position:center;
+}
+.img2{
+  height: 200px;
+  background-size: cover;
+  background-position:center;
+}
+
+.floral1 h5{
+  color: #ff6e4e;
+  font-weight: 400;
+
+}
+.floral1 h2{
+  font-size: 1.9rem;
+  color: black;
+  line-height: 1.4em;
+}
+.floral1 p{
+   color: rgb(101, 100, 100);
+   font-weight: 500;
+}
+.floral1 button{
+  width: 150px;
+  height: 50px;
+  border-radius: 10px;
+  background-color: #ff6e4e;
+  color: #ffffff;
+  font-weight: 500;
+  border: 1px solid #ff6e4e;
+  margin-bottom: 40px;
+
+}
+.floral1 button:hover{
+  background: linear-gradient(#ffffff,#de6347);
+  cursor: pointer;
+}
+
+.arrivel{
+  background-color: antiquewhite;
+}
+
+.arrivel1 h6{
+  font-weight: 400;
+  color: #ff6e4e;
+
+}
+.arrivel1 h2{
+  font-size: 2rem;
+  font-weight: 500;
+  color: black;
+}
+.arrivel1 p{
+  color: rgb(22, 22, 22);
+}
+
+.sale button{
+  width: 60px;
+  border-radius: 20px;
+  background-color: #ffffff;
+  border: 1px solid #ffffff;
+  position: relative;
+  bottom: -30px;
+  margin-left: 60px;
+  
+}
+
+.sale button:hover{
+  background: linear-gradient(#ffffff,#de6347);
+  cursor: pointer;
+}
+
+.sale p{
+  color: gray;
+  font-size: 1.3rem;
+}
+.sale h4{
+  font-weight: 400;
+
+}
+
+.sale span{
+  color: grey;
+}
+
+.sale:hover{
+  cursor: pointer;
+  
+}
+
+.offer{
+  background-color:#180000 ;
+}
+
+.offer img{
+  width: 100%;
+  padding-top: 30px;
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 130px 130px 0px 0px ;
+}
+.offer1 h6{
+  color: #ff6e4e;
+
+}
+.offer1 h2{
+  color: #ffffff;
+  font-size: 2rem;
+}
+.offer1 button{
+  width: 150px;
+  height: 50px;
+  border-radius: 10px;
+  background-color: #ff6e4e;
+  color: #ffffff;
+  font-weight: 500;
+  border: 1px solid #ff6e4e;
+
+}
+.offer1 button:hover{
+  background: linear-gradient(#ffffff,#de6347);
+  cursor: pointer;
+
+}
+
+.testimonial-img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto 1rem;
+}
+.carousel-item {
+  text-align: center;
+  padding: 2rem;
+}
+
+.testimonal h6{
+  color: #ff6e4e;
+}
+.testimonal h2{
+
+  font-size: 2rem;
+  font-weight: 450;
+  padding-bottom: 10px;
+  line-height: 1.4em;
+  
+
+}
+.testimonal2{
+  background-color: whitesmoke;
+  border:1px solid #ff6e4e;
+ box-shadow: 2px 2px 2px 2px #ff6e4e;
+}
+
+.bg-light{
+  background-color: rgb(251, 240, 242);
+
+}
+.footer1 h4{
+  font-size: 1.8rem;
+  padding-bottom: 10px;
+}
+.footer1 p{
+  color: grey;
+  line-height: 1.5em;
+}
+.link h4{
+  font-size: 1.8rem;
+  padding-left: 35px;
+}
+
+  
+
+.list-unstyled li :hover{
+  color: #ff6e4e;
+  cursor: pointer;
+  
+  
+}
+
+.contact h4{
+  font-size: 1.8rem;
+
+}
+small{
+  color: #ff6e4e;
+}
+
+
+
+
+
+
+@media(min-width:768px){
+
+  .hero-section{
+    padding: 20px;
+  }
+  .hero h1{
+    font-size: 2rem;
+    font-weight: 400;
+  }
+  .offer img{
+    width: 300px;
+   height: 400px;
+   border-radius: 200px 200px 0px 0px ;
+   
+  }
+
+  
+
+  .bar button{
+    width: 40px;
+    height: 40px;
+    font-size: 2rem;
+    border-radius: 8px;
+    
+  }
+
+  .img1{
+    height: 300px;
+    padding-bottom: 0px;
+  }
+
+  .img2{
+    height: 400px;
+    padding-bottom: 50px;
+    background-size: cover;
+    background-position:center;
+    padding-bottom: 100px;
+  }
+
+  .testimonal h2{
+  
+    font-size: 3rem;
+  
+  }
+
+  .testimonal p{
+    color: gray;
+    font-size: 1.3rem;
+  }
+  
+
+}
+
+@media(min-width:1024px){
+  .hero-section{
+    padding:0px 90px 0px 90px;
+  }
+
+  .hero-section h6{
+    font-size: 1.5rem;
+  }
+
+  .hero-section h2{
+    font-size: 3.7rem;
+  }
+  .hero-section p{
+    font-size: 1.4rem;
+  }
+
+  .Florist img{
+    width: 200px;
+     border-radius: 100px 100px 0px 0px;
+     
+   
+   }
+
+   .arrivel1 h2{
+    font-size: 3rem;
+    
+  }
+  .offer img{
+    width: 450px;
+   height: 450px;
+   border-radius: 240px 240px 0px 0px ;
+  }
+
+
+  .testimonal h2{
+  
+    font-size: 3.5rem;
+    
+  }
+  
+
+  
+
+  
+
+ 
+}
+
+@media(min-width:1440px){
+
+  .hero-section{
+    padding:0px  300px 0px 300px;
+  }
+
+  .Florist img{
+    width: 250px;
+     border-radius: 100px 100px 0px 0px;
+     
+   
+   }
+
+   .arrivel1 h2{
+    font-size: 3.5rem;
+    padding:0px 30px 10px 30px;
+    
+  }
+  .arrivel1 p{
+    font-size: 1.2rem;
+
+  }
+  .offer img{
+    width: 600px;
+   height: 600px;
+   border-radius: 270px 270px 0px 0px ;
+  }
+
+  .offer1 h2{
+    color: #ffffff;
+    font-size: 3rem;
+    line-height: 1.4em;
+  }
+
+
+}
+  
