@@ -301,9 +301,9 @@ header{
 
 }
 .testimonal2{
-  background-color: whitesmoke;
+  background-color: rgb(231, 226, 226);
   border:1px solid #ff6e4e;
- box-shadow: 2px 2px 2px 2px #ff6e4e;
+ 
 }
 
 .bg-light{
@@ -323,7 +323,9 @@ header{
   padding-left: 35px;
 }
 
-  
+.list-unstyled li{
+  color: grey;
+}
 
 .list-unstyled li :hover{
   color: #ff6e4e;
@@ -336,8 +338,12 @@ header{
   font-size: 1.8rem;
 
 }
+.small1{
+  padding-bottom: 20px;
+}
 small{
-  color: #ff6e4e;
+  color: black;
+ 
 }
 
 
@@ -435,6 +441,8 @@ small{
   .testimonal h2{
   
     font-size: 3.5rem;
+
+
     
   }
   
@@ -479,7 +487,11 @@ small{
     font-size: 3rem;
     line-height: 1.4em;
   }
-
+  
+  .testimonal2{
+    width: 50%;
+    margin: auto;
+  }
 
 }
   
